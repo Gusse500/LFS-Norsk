@@ -43,6 +43,64 @@
     -->
 
     <listitem>
+      <para>2026-12-01</para>
+      <itemizedlist>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til expat-2.11.0 (Sikkerhetsoppdatering). Fikser
+          <ulink url="&lfs-ticket-root;6088">#6088</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til flex-2.7.12. Fikser
+          <ulink url="&lfs-ticket-root;6082">#6082</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til gawk-5.4.2. Fikser
+          <ulink url="&lfs-ticket-root;6085">#6085</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til kmod-34.4. Fikser
+          <ulink url="&lfs-ticket-root;6089">#6089</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til libffi-3.8.2 (Sikkerhetsoppdatering). Fikser
+          <ulink url="&lfs-ticket-root;6080">#6080</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til iana-etc-20261124. Addresserer
+          <ulink url="&lfs-ticket-root;5006">#5006</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til linux-7.3.6. Fikser
+          <ulink url="&lfs-ticket-root;6086">#6096</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til man-db-2.13.3. Fikser
+          <ulink url="&lfs-ticket-root;6083">#6083</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til packaging-26.4 (Pythonmodul). Fikser
+          <ulink url="&lfs-ticket-root;6090">#6090</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til pkgconf-3.0.11 (Sikkerhetsoppdatering). Fikser
+          <ulink url="&lfs-ticket-root;6081">#6081</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til shadow-4.20.4 (Sikkerhetsoppdatering). Fikser
+          <ulink url="&lfs-ticket-root;6087">#6087</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til vim-9.2.1434. Addresserer
+          <ulink url="&lfs-ticket-root;4500">#4500</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til zstd-1.6.0. Fikser
+          <ulink url="&lfs-ticket-root;6091">#6091</ulink>.</para>
+        </listitem>
+      </itemizedlist>
+    </listitem>
+
+    <listitem>
       <para>2026-11-17</para>
       <itemizedlist>
         <listitem>
