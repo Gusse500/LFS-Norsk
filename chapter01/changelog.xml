@@ -41,7 +41,50 @@
     -->
 
     <listitem>
-      <para>2026-12-01</para>
+      <para>15.12.2026</para>
+      <itemizedlist>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til dbus-1.16.6 (Sikkerhetsoppdatering). Fikser
+          <ulink url="&lfs-ticket-root;6099">#6099</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til libffi-3.8.3 (Sikkerhetsoppdatering). Fikser
+          <ulink url="&lfs-ticket-root;6097">#6097</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til linux-7.3.8. Fikser
+          <ulink url="&lfs-ticket-root;6093">#6093</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til openssl-4.1.1 (Sikkerhetsoppdatering). Fikser
+          <ulink url="&lfs-ticket-root;6094">#6094</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til procps-ng-4.0.8. Fikser
+          <ulink url="&lfs-ticket-root;6203">#6103</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til Python3-3.15.3 (Sikkerhetsoppdatering). Fikser
+          <ulink url="&lfs-ticket-root;6102">#6102</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til sqlite-autoconf-3550000 (3.55.0). Fikser
+          <ulink url="&lfs-ticket-root;6098">#6098</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til tcl-9.0.4. Fikser
+          <ulink url="&lfs-ticket-root;5570">#5570</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til xz-5.8.5 (Sikkerhetsoppdatering). Fikser
+          <ulink url="&lfs-ticket-root;6096">#6096</ulink>.</para>
+        </listitem>
+      </itemizedlist>
+    </listitem>
+
+
+    <listitem>
+      <para>01.12.2026</para>
       <itemizedlist>
         <listitem>
           <para>[bdubbs] - Oppdatering til expat-2.11.0 (Sikkerhetsoppdatering). Fikser
@@ -99,7 +142,7 @@
     </listitem>
 
     <listitem>
-      <para>2026-11-17</para>
+      <para>17.11.2026</para>
       <itemizedlist>
         <listitem>
           <para>[xry111] - Oppdater glibc oppstrøms fiks patch
