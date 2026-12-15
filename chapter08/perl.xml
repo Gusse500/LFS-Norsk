@@ -108,6 +108,9 @@ export BUILD_BZIP2=0</userinput></screen>
 
 <screen><userinput remap="test">TEST_JOBS=$(nproc) make test_harness</userinput></screen>
 
+    <para>Seks tester er kjent for å mislykkes i op/magic.t på grunn av
+      endringer i coreutils 9.12 og nyere.</para>
+
     <para>Installer pakken og rydd opp:</para>
 
 <screen><userinput remap="install">make install
