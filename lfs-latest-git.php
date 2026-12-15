@@ -141,7 +141,7 @@ if ( $package == "libpipeline") $dirpath = "https://download-mirror.savannah.gnu
 //if ( $package == "libtool"    ) $dirpath = "https://www.gnu.org/software/libtool";
 if ( $package == "libtool"    ) $dirpath = "https://mirrors.ibiblio.org/gnu/libtool/";
 if ( $package == "libxcrypt"  ) $dirpath = github("besser82/libxcrypt");
-if ( $package == "linux"      ) $dirpath = "https://www.kernel.org/pub/linux/kernel/v7.x"
+if ( $package == "linux"      ) $dirpath = "https://www.kernel.org/pub/linux/kernel/v7.x";
 if ( $package == "lz4"        ) $dirpath = github("lz4/lz4");
 if ( $package == "man-db"     ) $dirpath = "https://download-mirror.savannah.gnu.org/releases/man-db";
 if ( $package == "markupsafe" ) $dirpath = "https://pypi.org/rss/project/markupsafe/releases.xml";
@@ -266,7 +266,7 @@ if ( $package == "zstd"       ) $dirpath = github("facebook/zstd");
   }
 
   if ( $package == "tcl" )
-     return find_max( $lines, "/Tcl.8/", "/^.*Tcl.(\d\.[\d\.]*\d)\/.*$/" );
+     return find_max( $lines, "/Tcl/", "/^.*Tcl.(\d\.[\d\.]*\d)\/.*$/" );
 
   if ( $package == "gmp" )
      return find_max( $lines, "/$package/", "/^.*$package-([\d\._]*\d[a-z]?).tar.*$/" );
