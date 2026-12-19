@@ -146,7 +146,7 @@ tar -cJpf $HOME/lfs-temp-tools-&version;.tar.xz .</userinput></screen>
       Siden kildene ligger under
       <filename class="directory">$LFS</filename>, er de inkludert i
       sikkerhetskopieringsarkivet, slik at de ikke trenger å lastes ned igjen. Etter
-      å ha sjekket at <envar>$LFS</envar> er riktig innstilt,
+      å ha sjekket at <envar>LFS</envar> variabelen er riktig innstilt,
       gjenopprett sikkerhetskopien ved å utføre følgende kommandoer:
     </para>
 
