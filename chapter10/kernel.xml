@@ -334,9 +334,9 @@
       <varlistentry>
         <term>
           <parameter>
-            Mark VGA/VBE/EFI FB as generic system framebuffer
-          </parameter> og
-          <parameter>Simple framebuffer driver</parameter>
+            EFI framebuffer driver
+            </parameter> og/eller
+          <parameter>VESA framebuffer driver</parameter>
         </term>
         <listitem>
           <para>Disse gjør det mulig å bruke VESA rammebufferen (eller EFI
@@ -344,16 +344,18 @@
           VESA rammebufferen vil bli satt opp av GRUB (eller EFI
           rammebuffer vil bli satt opp av UEFI fastvaren), så DRM panikk
           handleren kan fungere før den GPU spesifikke DRM driveren er
-          lastet.</para>
+          lastet. Du kan bare aktivere ett av disse alternativene hvis du vet
+          hvilket oppstartssystem som skal brukes, men aktivering av begge gjør
+          ikke skade.</para>
         </listitem>
       </varlistentry>
 
       <varlistentry>
         <term>
           <parameter>
-            Enable legacy fbdev support for your modesetting driver
+            Aktiver legacy fbdev støtte for din modesetting driver
           </parameter> og
-          <parameter>Framebuffer Console support</parameter>
+          <parameter>Framebuffer konsollstøtte</parameter>
         </term>
         <listitem>
           <para>Disse er nødvendige for å vise Linux konsollen på en
@@ -365,7 +367,7 @@
       </varlistentry>
 
       <varlistentry>
-        <term><parameter>Support x2apic</parameter></term>
+        <term><parameter>Støtte for x2apic</parameter></term>
         <listitem>
           <para>Støtte for å kjøre avbruddskontrolleren for 64-bit x86
           prosessorer i x2APIC-modus. x2APIC kan være aktivert av fastvare på

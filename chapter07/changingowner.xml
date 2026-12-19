@@ -14,7 +14,7 @@
     <para>Kommandoene i resten av denne boken må utføres
      logget på som bruker <systemitem class="username">root</systemitem> og ikke
      lenger som bruker <systemitem class="username">lfs</systemitem>. Også dobbelt
-     sjekk at <envar>$LFS</envar> er satt i <systemitem
+     sjekk at <envar>LFS</envar> variabelen er satt i <systemitem
     class="username">root</systemitem> sitt miljø.</para>
   </note>
 
