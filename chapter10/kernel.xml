@@ -512,6 +512,31 @@
 
   </sect2>
 
+  <sect2 id="conf-inotify" role="configuration">
+    <title>Konfigurering av Linux Inotify grenser</title>
+
+    <indexterm zone="conf-inotify">
+      <primary sortas="e-/etc/sysctl.d/inotify.conf">/etc/sysctl.d/inotify.conf</primary>
+    </indexterm>
+
+    <para>
+      Mange applikasjoner påkaller
+      <ulink role='man' url='&man;/inotify.7'>inotify(7)</ulink> API til å
+      overvåke filsystemhendelser. Standardgrensene for inotify
+      ressursene er for trange for noen av disse programmene, øk dem
+      nå:
+    </para>
+
+<screen><userinput>cat &gt; /etc/sysctl.d/inotify.conf &lt;&lt; EOF
+<literal># Begin /etc/sysctl.d/inotify.conf
+fs.inotify.max_queued_events = 32768
+fs.inotify.max_user_instances = 512
+fs.inotify.max_user_watches = 524288
+# End /etc/sysctl.d/inotify.conf</literal>
+EOF</userinput></screen>
+
+  </sect2>
+
   <sect2 id="contents-kernel" role="content">
     <title>Innhold i Linux</title>
 
