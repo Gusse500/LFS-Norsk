@@ -16,7 +16,7 @@
 <!ENTITY bzip2-docs-patch-size "1.6 KB">
 
 <!ENTITY coreutils-i18n-patch "coreutils-&coreutils-version;-i18n-1.patch">
-<!ENTITY coreutils-i18n-patch-md5 "e776ce5c8e03e065dc07dc6f20ab65e9">
+<!ENTITY coreutils-i18n-patch-md5 "a6f6427757a2699329cb30cad8de5c38">
 <!ENTITY coreutils-i18n-patch-size "67 KB">
 
 <!ENTITY expect-tcl9-patch "expect-&expect-version;-tcl9-1.patch">
