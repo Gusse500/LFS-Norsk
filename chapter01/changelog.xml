@@ -43,6 +43,60 @@
     -->
 
     <listitem>
+      <para>01.01.2027</para>
+      <itemizedlist>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til coreutils-9.13. Fikser
+          <ulink url="&lfs-ticket-root;6113">#6113</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til flex-2.7.28. Fikser
+          <ulink url="&lfs-ticket-root;6092">#6092</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til iana-lfs-etc-20261229. Addresserer
+          <ulink url="&lfs-ticket-root;5006">#5006</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til lz4-1.12.0. Fikser
+          <ulink url="&lfs-ticket-root;6115">#6115</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til man-pages-6.21. Fikser
+          <ulink url="&lfs-ticket-root;6110">#6110</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til meson-1.13.1. Fikser
+          <ulink url="&lfs-ticket-root;6111">#6111</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til pcre2-10.50 (Sikkerhetsoppdatering). Fikser
+          <ulink url="&lfs-ticket-root;6108">#6108</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til pkgconf-3.0.12. Fikser
+          <ulink url="&lfs-ticket-root;6117">#6117</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til shadow-4.21.1 (Sikkerhetsoppdatering). Fikser
+          <ulink url="&lfs-ticket-root;6107">#6107</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til systemd-263. Fikser
+          <ulink url="&lfs-ticket-root;6109">#6109</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til tcl9.0.5. Fikser
+          <ulink url="&lfs-ticket-root;6104">#6104</ulink>.</para>
+        </listitem>
+        <listitem>
+          <para>[bdubbs] - Oppdatering til vim-9.2.1638 (Sikkerhetsoppdatering). Fikser
+          <ulink url="&lfs-ticket-root;6112">#6112</ulink>.</para>
+        </listitem>
+      </itemizedlist>
+    </listitem>
+
+    <listitem>
       <para>15.12.2026</para>
       <itemizedlist>
         <listitem>
