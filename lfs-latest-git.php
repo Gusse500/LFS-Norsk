@@ -133,7 +133,7 @@ if ( $package == "flit_core"  ) $dirpath = "https://pypi.org/rss/project/flit-co
 if ( $package == "gcc"        ) $dirpath = max_parent( $dirpath, "gcc-" );
 if ( $package == "grub"       ) $dirpath = "https://gitlab.freedesktop.org/api/v4/projects/26558/releases";
 if ( $package == "gzip"       ) $dirpath = "https://ftp.gnu.org/gnu/gzip";
-if ( $package == "iana-etc"   ) $dirpath = github("Mic92/iana-etc");
+if ( $package == "iana-etc-lfs") $dirpath = github("lfs-book/iana-etc");
 if ( $package == "intltool"   ) $dirpath = "https://launchpad.net/intltool/trunk";
 if ( $package == "jinja"      ) $dirpath = "https://pypi.org/rss/project/jinja2/releases.xml";
 if ( $package == "libffi"     ) $dirpath = github("libffi/libffi");
@@ -166,7 +166,6 @@ if ( $package == "sqlite-doc" ) $dirpath = "https://sqlite.org/download.html";
 if ( $package == "sysvinit"   ) $dirpath = github("slicer69/sysvinit");
 if ( $package == "sysklogd"   ) $dirpath = github("troglobit/sysklogd");
 if ( $package == "systemd"    ) $dirpath = github("systemd/systemd");
-#if ( $package == "tcl"        ) $dirpath = "https://www.tcl.tk/software/tcltk/download.html";
 if ( $package == "tcl"        ) $dirpath = "https://sourceforge.net/projects/tcl/files/Tcl/";
 if ( $package == "util-linux" ) $dirpath = max_parent( $dirpath, "v." );
 if ( $package == "vim"        ) $dirpath = "https://github.com/vim/vim/tags";
@@ -268,7 +267,7 @@ if ( $package == "zstd"       ) $dirpath = github("facebook/zstd");
      return find_max( $lines, "/Tcl/", "/^.*Tcl.(\d\.[\d\.]*\d)\/.*$/" );
 
   if ( $package == "gmp" )
-     return find_max( $lines, "/$package/", "/^.*$package-([\d\._]*\d[a-z]?).tar.*$/" );
+     return find_max( $lines, "/tcl/", "/^.*tcl(\d\.[\d\.]*\d)-src.*$/" );
 
   if ( $package == "dbus" )
      return find_even_max( $lines, "/$package/", "/^.*$package-([\d\.]+).tar.*$/" );
